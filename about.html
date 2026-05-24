@@ -4,30 +4,35 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>About Me | Faith Tsemi</title>
+    <!-- Link to external stylesheet -->
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
     <header>
         <button>FT</button>
 
-        <nav>
+        <button class="hamburger" onclick="toggleMenu()">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav id="main-nav">
             <a href="index.html">Home</a>
             <a href="about.html">About Me</a>
             <a href="contact.html">Contact Us</a>
         </nav>
     </header>
 
-    <hr>
-
-    <!-- for my tittle -->
-    <section>
+    <!-- Page title banner -->
+    <section class="page-hero">
         <p>Get to know me</p>
         <h1>About Me</h1>
     </section>
 
-    <hr>
-
-    <main>
+    <!-- My story, education and skills -->
+    <main class="about-main">
 
         <div>
             <h2>My Story</h2>
@@ -55,7 +60,7 @@
                 </li>
                 <li>
                     <strong>Web Development</strong><br>
-                    Self-taught &amp; Coursework 
+                    Self-taught &amp; Coursework
                 </li>
             </ul>
         </div>
@@ -77,15 +82,14 @@
 
     </main>
 
-    <hr>
-
     <footer>
 
         <div>
-            <p>Polokwane, Seshego Zone5</p>
-            <br>
-            <button><a href="https://github.com/faithtsemi" target="_blank">GitHub</a></button>
-            <button><a href="https://linkedin.com/in/faithtsemi" target="_blank">LinkedIn</a></button>
+            <p>Polokwane, Seshego Zone 5</p>
+            <div class="social-buttons">
+                <button><a href="https://github.com/faithtsemi" target="_blank">GitHub</a></button>
+                <button><a href="https://linkedin.com/in/faithtsemi" target="_blank">LinkedIn</a></button>
+            </div>
         </div>
 
         <div>
@@ -111,6 +115,13 @@
         </div>
 
     </footer>
+
+    <script>
+        function toggleMenu() {
+            const nav = document.getElementById('main-nav');
+            nav.classList.toggle('open');
+        }
+    </script>
 
 </body>
 </html>

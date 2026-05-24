@@ -4,30 +4,35 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contact Us | Faith Tsemi</title>
+    <!-- Link to external stylesheet -->
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
     <header>
         <button>FT</button>
 
-        <nav>
+        <button class="hamburger" onclick="toggleMenu()">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav id="main-nav">
             <a href="index.html">Home</a>
             <a href="about.html">About Me</a>
             <a href="contact.html">Contact Us</a>
         </nav>
     </header>
 
-    <hr>
-
-    <section>
+    <!-- Page title banner -->
+    <section class="page-hero">
         <p>Let's connect</p>
         <h1>Contact Us</h1>
     </section>
 
-    <hr>
-
- 
-    <main>
+    <!-- Contact details and message form -->
+    <main class="contact-main">
 
         <div>
             <h2>Get In Touch</h2>
@@ -37,26 +42,27 @@
                 through any of the channels below.
             </p>
 
-            <p><strong>Email:</strong>tsemimasesi8@email.com</p>
+            <p><strong>Email:</strong> tsemimasesi8@email.com</p>
             <p><strong>Phone:</strong> +27 676570031</p>
             <p><strong>Location:</strong> Polokwane, South Africa</p>
             <p><strong>Availability:</strong> Mon &ndash; Fri, 9:00 AM &ndash; 5:00 PM SAST</p>
         </div>
 
+        <!-- Form for users to send me a message -->
         <div>
             <h2>Send a Message</h2>
             <form>
-                <label for="name">Your Name</label><br>
-                <input type="text" id="name" name="name" placeholder="e.g. John Doe"><br><br>
+                <label for="name">Your Name</label>
+                <input type="text" id="name" name="name" placeholder="e.g. John Doe">
 
-                <label for="email">Email Address</label><br>
-                <input type="email" id="email" name="email" placeholder="e.g. john@email.com"><br><br>
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="e.g. john@email.com">
 
-                <label for="subject">Subject</label><br>
-                <input type="text" id="subject" name="subject" placeholder="e.g. Project Inquiry"><br><br>
+                <label for="subject">Subject</label>
+                <input type="text" id="subject" name="subject" placeholder="e.g. Project Inquiry">
 
-                <label for="message">Message</label><br>
-                <textarea id="message" name="message" rows="6" cols="40" placeholder="Tell me about your project or question..."></textarea><br><br>
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="6" placeholder="Tell me about your project or question..."></textarea>
 
                 <button type="submit">Send Message</button>
             </form>
@@ -64,20 +70,16 @@
 
     </main>
 
-    <hr>
-
- 
     <footer>
 
-       
         <div>
-            <p>Polokwane, Seshego Zone5</p>
-            <br>
-            <button><a href="https://github.com/faithtsemi" target="_blank">GitHub</a></button>
-            <button><a href="https://linkedin.com/in/faithtsemi" target="_blank">LinkedIn</a></button>
+            <p>Polokwane, Seshego Zone 5</p>
+            <div class="social-buttons">
+                <button><a href="https://github.com/faithtsemi" target="_blank">GitHub</a></button>
+                <button><a href="https://linkedin.com/in/faithtsemi" target="_blank">LinkedIn</a></button>
+            </div>
         </div>
 
-        
         <div>
             <ul>
                 <li><a href="index.html">Home</a></li>
@@ -86,7 +88,6 @@
             </ul>
         </div>
 
-  
         <div>
             <fieldset>
                 <legend>Map</legend>
@@ -102,6 +103,13 @@
         </div>
 
     </footer>
+
+    <script>
+        function toggleMenu() {
+            const nav = document.getElementById('main-nav');
+            nav.classList.toggle('open');
+        }
+    </script>
 
 </body>
 </html>

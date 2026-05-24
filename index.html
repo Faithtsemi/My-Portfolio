@@ -4,66 +4,71 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Faith Tsemi | Portfolio</title>
+    <!-- Link to external stylesheet -->
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <!--This is my header ,it contains my logo and navigation links -->
+    <!-- My header: logo, hamburger menu for mobile, and nav links -->
     <header>
-        <button>FT</button> 
+        <button>FT</button>
 
-        <nav>
+        <!-- Hamburger button shows on mobile screens -->
+        <button class="hamburger" onclick="toggleMenu()">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav id="main-nav">
             <a href="index.html">Home</a>
             <a href="about.html">About Me</a>
             <a href="contact.html">Contact Us</a>
         </nav>
     </header>
 
-    <hr>
-
-    <!--my video tag -->
-    <section>
-        <video width="900" height="400" controls autoplay muted loop>
+    <!-- My hero video at the top of the page -->
+    <section class="hero-section">
+        <video controls autoplay muted loop>
             <source src="video.mp4" type="video/mp4">
         </video>
     </section>
 
-    <hr>
-
-    <!-- Contains my main content -->
+    <!-- My name, bio and profile photo -->
     <main>
         <div>
             <h1>Faith Tsemi</h1>
             <p>
-                <strong></strong> Full-stack developer building responsive web apps with Vue.js, JavaScript, and PostgreSQL.
-              
+                Full-stack developer building responsive web apps with Vue.js, JavaScript, and PostgreSQL.
             </p>
             <p>
                 I built a full-stack todo app with user auth, CRUD operations, and a clean UI.
                 Open to freelance projects and junior dev roles.
             </p>
+            <!-- Link to my about page -->
             <a href="about.html">Learn More About Me</a>
         </div>
 
+        <!-- My profile photo -->
         <div>
-            <img src="my pic.jpeg" alt="Faith Tsemi" width="200" height="200">
+            <img src="my pic.jpeg" alt="Faith Tsemi">
         </div>
     </main>
 
-    <hr>
-
+    <!-- Footer: address and socials, quick links, embed map -->
     <footer>
 
+        <!-- Left: my address and social media links -->
         <div>
-            <p>Polokwane,Seshego zone 5</p>
-            <br>
-            <!--Links to my socials -->
-            <button><a href="https://github.com/faithtsemi" target="_blank">GitHub</a></button>
-            <button><a href="https://linkedin.com/in/faithtsemi" target="_blank">LinkedIn</a></button>
+            <p>Polokwane, Seshego Zone 5</p>
+            <div class="social-buttons">
+                <button><a href="https://github.com/faithtsemi" target="_blank">GitHub</a></button>
+                <button><a href="https://linkedin.com/in/faithtsemi" target="_blank">LinkedIn</a></button>
+            </div>
         </div>
 
-        <!-- quick links to navigate from the footer -->
+        <!-- Middle: quick links so users can navigate from the footer -->
         <div>
-    
             <ul>
                 <li><a href="index.html">Home</a></li>
                 <li><a href="about.html">About Me</a></li>
@@ -71,7 +76,7 @@
             </ul>
         </div>
 
-        <!-- Contains  my embed map -->
+        <!-- Right: my Google Maps location -->
         <div>
             <fieldset>
                 <legend>Map</legend>
@@ -87,6 +92,14 @@
         </div>
 
     </footer>
+
+    <!-- JavaScript for hamburger menu toggle -->
+    <script>
+        function toggleMenu() {
+            const nav = document.getElementById('main-nav');
+            nav.classList.toggle('open');
+        }
+    </script>
 
 </body>
 </html>
